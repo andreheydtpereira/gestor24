@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    match /{document=**} {
+      allow read: if signedIn();
+    }
+
+    match /pendencias/{id} {
+      allow write: if signedIn();
+    }
+
+    match /tasks/{id} {
+      allow write: if signedIn();
+    }
+
+    match /users/{id} {
+      allow write: if signedIn();
+    }
+  }
+}

@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+}
+
+header {
+  background: #1e293b;
+  padding: 15px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  background: #7c3aed;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+#log {
+  padding: 15px;
+}
